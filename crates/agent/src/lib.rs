@@ -6,6 +6,8 @@
 use std::os::unix::fs::MetadataExt;
 use std::path::Path;
 
+pub mod broker;
+pub mod place;
 pub mod policy;
 pub mod receipt;
 pub mod tree;
