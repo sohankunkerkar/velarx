@@ -4678,7 +4678,12 @@ version = "0.1.0"
 name = "velarx-agent"
 version = "0.1.0"
 dependencies = [
+ "hex",
+ "rustix",
  "serde",
+ "sha2",
+ "tempfile",
+ "velarx-sys",
 ]
 
 [[package]]

@@ -5,3 +5,12 @@
 //! run ends with a signed receipt.
 
 pub mod policy;
+pub mod tree;
+
+pub type Res<T> = Result<T, String>;
+
+pub(crate) fn now() -> u64 {
+    std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .map_or(0, |d| d.as_secs())
+}

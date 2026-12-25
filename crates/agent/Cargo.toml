@@ -16,7 +16,14 @@ path = "src/lib.rs"
 doctest = false
 
 [dependencies]
+velarx-sys = { path = "../sys" }
+hex.workspace = true
+rustix = { workspace = true, features = ["fs"] }
 serde = { workspace = true, features = ["derive"] }
+sha2.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
 
 [lints]
 workspace = true
