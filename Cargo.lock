@@ -4679,10 +4679,13 @@ name = "velarx-agent"
 version = "0.1.0"
 dependencies = [
  "hex",
+ "openssl",
  "rustix",
  "serde",
+ "serde_json",
  "sha2",
  "tempfile",
+ "velarx-base",
  "velarx-sys",
 ]
 
