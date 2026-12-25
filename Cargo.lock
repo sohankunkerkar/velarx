@@ -4695,6 +4695,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "velarx-agent-relay"
+version = "0.1.0"
+dependencies = [
+ "rustix",
+ "tokio",
+]
+
+[[package]]
 name = "velarx-answer-core"
 version = "0.1.0"
 
