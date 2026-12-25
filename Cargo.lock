@@ -4675,6 +4675,13 @@ name = "velarx-addr-core"
 version = "0.1.0"
 
 [[package]]
+name = "velarx-agent"
+version = "0.1.0"
+dependencies = [
+ "serde",
+]
+
+[[package]]
 name = "velarx-answer-core"
 version = "0.1.0"
 
