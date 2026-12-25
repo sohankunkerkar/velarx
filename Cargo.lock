@@ -4690,8 +4690,17 @@ dependencies = [
  "sha2",
  "tempfile",
  "tokio",
+ "toml",
  "velarx-base",
  "velarx-sys",
+]
+
+[[package]]
+name = "velarx-agent-bin"
+version = "0.1.0"
+dependencies = [
+ "clap",
+ "velarx-agent",
 ]
 
 [[package]]

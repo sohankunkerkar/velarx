@@ -10,6 +10,7 @@ pub mod broker;
 pub mod place;
 pub mod policy;
 pub mod receipt;
+pub mod run;
 pub mod tree;
 
 pub type Res<T> = Result<T, String>;
